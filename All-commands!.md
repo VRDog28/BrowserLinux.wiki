@@ -5,7 +5,7 @@
 - chmod
 - clear
 - cp
-- data
+- date
 - dmesg
 - echo
 - env
