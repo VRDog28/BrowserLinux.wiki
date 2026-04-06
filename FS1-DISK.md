@@ -31,4 +31,14 @@ you have path, line count, metadata
 type `sudo powerwash` to powerwash and reset your system
 ## 💿 RCVR FILES
 rcvr stands for recovery which is a backup/recovery file for a fs1 filesystem
+## 🔒 The fs1 permission system
+Unlike linux, BrowserLinux uses the fs1 permission system which supports write and read permissions.  
+These are stored in the metadata of a folder.  
+You can use `chmod 0 0 /etc` to set the write and read permission of /etc to 0 0  
+### 🔐 PERMISSION LEVELS
+0 = Everyone  
+1 = Admins  
+2 = System  
+3 = Kernel  
+4 = Root  
 
