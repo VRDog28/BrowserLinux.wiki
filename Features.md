@@ -9,7 +9,7 @@ sudo -s
 nano /etc/profiles/default.conf
 ````
 
-### Example config:
+### 📢 Example config:
 
 ```ini
 cwd="/home"
