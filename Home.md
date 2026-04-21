@@ -37,4 +37,6 @@ tip: You can enter `cd myfolder` to head into your newly created folder!
 - pwd  
 type `pwd` to see where you are
 
+View full wiki here: https://vrdog28.github.io/BrowserLinux/wiki
+
 
